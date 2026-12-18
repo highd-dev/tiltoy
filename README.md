@@ -1,6 +1,6 @@
 # Tiltoy website
 
-Trang web của [Tiltoy](https://dousol.github.io/tiltoy/), thước thuỷ cho iPhone. Trang tĩnh, không có bước build, chạy trên GitHub Pages từ nhánh `main`.
+Trang web của [Tiltoy](https://highd-dev.github.io/tiltoy/), thước thuỷ cho iPhone. Trang tĩnh, không có bước build, chạy trên GitHub Pages từ nhánh `main`.
 
 | Trang | Tiếng Anh | Tiếng Việt |
 |---|---|---|
@@ -10,9 +10,9 @@ Trang web của [Tiltoy](https://dousol.github.io/tiltoy/), thước thuỷ cho 
 
 Đường dẫn dùng cho App Store Connect:
 
-- Privacy Policy URL: https://dousol.github.io/tiltoy/privacy.html
-- Support URL: https://dousol.github.io/tiltoy/support.html
-- Marketing URL: https://dousol.github.io/tiltoy/
+- Privacy Policy URL: https://highd-dev.github.io/tiltoy/privacy.html
+- Support URL: https://highd-dev.github.io/tiltoy/support.html
+- Marketing URL: https://highd-dev.github.io/tiltoy/
 
 Mọi link trong trang đều là link tương đối, nên khi gắn tên miền riêng (Settings › Pages › Custom domain) không phải sửa gì.
 
