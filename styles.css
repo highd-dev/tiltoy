@@ -1,0 +1,100 @@
+/* Tiltoy website. The palette is the app's Ceramic skin by day and its Night skin in the dark. */
+
+:root {
+  --paper: #ede3d2;
+  --floor: #f6eedf;
+  --ink: #1f2a44;
+  --soft: #5b6178;
+  --line: #d6c8b0;
+  --glaze: #e2532f;
+  --glaze-deep: #b93d1f;
+  --ball: #1f2a44;
+  --ball-stripe: #f6eedf;
+  --link: #b93d1f;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #10131a;
+    --floor: #0b0d12;
+    --ink: #f1f3f8;
+    --soft: #a3abc0;
+    --line: #2c3344;
+    --glaze: #262b38;
+    --glaze-deep: #1a1e28;
+    --ball: #f0b840;
+    --ball-stripe: #fff1c9;
+    --link: #f0b840;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: var(--link); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* Header */
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; }
+.brand { display: flex; align-items: center; gap: 0.7rem; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 1.2rem; letter-spacing: -0.01em; }
+.brand img { width: 40px; height: 40px; border-radius: 22%; box-shadow: 0 2px 6px rgb(0 0 0 / 0.18); }
+.lang { display: flex; gap: 0.25rem; font-size: 0.9rem; font-weight: 700; }
+.lang a, .lang span { padding: 0.3rem 0.7rem; border-radius: 999px; text-decoration: none; color: var(--soft); }
+.lang span { background: var(--ink); color: var(--paper); }
+
+/* Hero */
+
+.hero { text-align: center; padding: 1.5rem 0 3rem; }
+.hero h1 { margin: 2rem 0 0.4rem; font-size: clamp(2.4rem, 9vw, 4rem); line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; text-wrap: balance; }
+.hero p { margin: 0 auto; max-width: 30rem; font-size: 1.2rem; color: var(--soft); text-wrap: balance; }
+.badge { display: inline-block; margin-top: 1.6rem; padding: 0.7rem 1.3rem; border-radius: 999px; background: var(--ink); color: var(--paper); font-weight: 700; }
+
+/* The dish: a glazed rim, a pale floor, a centre mark and a striped ball that rolls a little. */
+
+.dish { position: relative; width: min(62vw, 17rem); aspect-ratio: 1; margin: 0 auto; border-radius: 50%; background: var(--glaze); box-shadow: inset 0 -10px 0 var(--glaze-deep), 0 18px 30px rgb(0 0 0 / 0.22); }
+.dish::before { content: ""; position: absolute; inset: 11%; border-radius: 50%; background: var(--floor); box-shadow: inset 0 8px 14px rgb(0 0 0 / 0.18); }
+.dish::after { content: ""; position: absolute; left: 50%; top: 50%; width: 30%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; border: 3px solid var(--line); }
+.ball { position: absolute; z-index: 1; left: 50%; top: 50%; width: 22%; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: linear-gradient(115deg, var(--ball) 0 38%, var(--ball-stripe) 38% 62%, var(--ball) 62%); box-shadow: 0 7px 9px rgb(0 0 0 / 0.3); animation: roll 7s ease-in-out infinite; }
+
+@keyframes roll {
+  0%, 100% { translate: -50% -50%; rotate: 0deg; }
+  30% { translate: 55% -95%; rotate: 150deg; }
+  60% { translate: -150% -15%; rotate: -130deg; }
+  80% { translate: -50% -50%; rotate: 0deg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ball { animation: none; }
+}
+
+/* Content */
+
+.cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); padding: 0; margin: 0 0 3rem; list-style: none; }
+.cards li { padding: 1.2rem 1.3rem; border-radius: 1.2rem; background: var(--floor); border: 1px solid var(--line); }
+.cards h2 { margin: 0 0 0.3rem; font-size: 1.1rem; }
+.cards p { margin: 0; color: var(--soft); font-size: 0.98rem; }
+
+.page { padding: 1rem 0 3rem; }
+.page h1 { font-size: clamp(2rem, 7vw, 2.8rem); line-height: 1.1; letter-spacing: -0.02em; margin: 1.5rem 0 0.3rem; }
+.page h2 { font-size: 1.25rem; margin: 2.2rem 0 0.4rem; }
+.page .meta { color: var(--soft); margin: 0 0 1.5rem; }
+.page li { margin: 0.35rem 0; }
+.page .lead { font-size: 1.2rem; font-weight: 700; }
+
+/* Footer */
+
+.foot { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; color: var(--soft); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; justify-content: space-between; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+.foot a { color: var(--soft); }

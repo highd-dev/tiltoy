@@ -1,2 +1,25 @@
-# tiltoy
-Website for Tiltoy, a bubble level for iPhone: about, privacy policy and support pages.
+# Tiltoy website
+
+Trang web của [Tiltoy](https://dousol.github.io/tiltoy/), thước thuỷ cho iPhone. Trang tĩnh, không có bước build, chạy trên GitHub Pages từ nhánh `main`.
+
+| Trang | Tiếng Anh | Tiếng Việt |
+|---|---|---|
+| Giới thiệu | `index.html` | `vi.html` |
+| Quyền riêng tư | `privacy.html` | `privacy-vi.html` |
+| Hỗ trợ | `support.html` | `support-vi.html` |
+
+Đường dẫn dùng cho App Store Connect:
+
+- Privacy Policy URL: https://dousol.github.io/tiltoy/privacy.html
+- Support URL: https://dousol.github.io/tiltoy/support.html
+- Marketing URL: https://dousol.github.io/tiltoy/
+
+Mọi link trong trang đều là link tương đối, nên khi gắn tên miền riêng (Settings › Pages › Custom domain) không phải sửa gì.
+
+Xem thử trên máy:
+
+```sh
+python3 -m http.server 4180
+```
+
+Khi app thay đổi cách dùng dữ liệu, sửa cả hai trang quyền riêng tư và ngày "Last updated" / "Cập nhật lần cuối" trước khi phát hành bản đó.
