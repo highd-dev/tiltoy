@@ -1,6 +1,6 @@
 # Tiltoy website
 
-Trang web của [Tiltoy](https://highd-dev.github.io/tiltoy/), thước thuỷ cho iPhone. Trang tĩnh, không có bước build, chạy trên GitHub Pages từ nhánh `main`.
+Trang web của [Tiltoy](https://highd-dev.github.io/tiltoy/), thước thuỷ cho iPhone và iPad. Trang tĩnh, không có bước build, chạy trên GitHub Pages từ nhánh `main`.
 
 | Trang | Tiếng Anh | Tiếng Việt |
 |---|---|---|
