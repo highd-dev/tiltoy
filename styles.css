@@ -1,4 +1,4 @@
-/* Tiltoy website. The palette is the app's Ceramic skin by day and its Night skin in the dark. */
+/* Nice Level website. The palette is the app's Ceramic skin by day and its Night skin in the dark. */
 
 :root {
   --paper: #ede3d2;
@@ -59,6 +59,7 @@ a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-ra
 .hero { text-align: center; padding: 1.5rem 0 3rem; }
 .hero h1 { margin: 2rem 0 0.4rem; font-size: clamp(2.4rem, 9vw, 4rem); line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; text-wrap: balance; }
 .hero p { margin: 0 auto; max-width: 30rem; font-size: 1.2rem; color: var(--soft); text-wrap: balance; }
+.hero .was { margin-top: 1.4rem; font-size: 0.95rem; }
 .get { display: inline-block; margin-top: 1.6rem; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none; box-shadow: 0 6px 14px rgb(0 0 0 / 0.2); transition: scale 0.15s, box-shadow 0.15s; }
 .get:hover { scale: 1.03; }
 .get:active { scale: 0.96; box-shadow: 0 2px 5px rgb(0 0 0 / 0.25); }

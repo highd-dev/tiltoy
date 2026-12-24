@@ -1,6 +1,8 @@
-# Tiltoy website
+# Nice Level website
 
-Trang web của [Tiltoy](https://highd-dev.github.io/tiltoy/), thước thuỷ cho iPhone và iPad. Trang tĩnh, không có bước build, chạy trên GitHub Pages từ nhánh `main`.
+Trang web của [Nice Level](https://highd-dev.github.io/tiltoy/), thước thuỷ cho iPhone và iPad. Trang tĩnh, không có bước build, chạy trên GitHub Pages từ nhánh `main`.
+
+Tới hết bản 1.2 app tên là Tiltoy. Repo và địa chỉ trang web giữ chữ `tiltoy`, vì các bản đã phát hành và App Store Connect đang trỏ tới đó.
 
 | Trang | Tiếng Anh | Tiếng Việt |
 |---|---|---|
